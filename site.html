@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><link rel="stylesheet" href="quiz.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz de Manutenção de Hardware</title>
+
+
+</head>
+<body>
+
+<header>
+    <h1>Quiz de Manutenção de Hardware</h1>
+    <h2 class="subtitulo">Mostre o que você aprendeu!</h2>
+</header>
+<div class="container">
+
+    <div class="pergunta">
+        <h2> 1. Oque e Hardware?</h2>
+
+        <label><input type="radio" name="q1" value="0"> Armazenar arquivos</label>
+        <label><input type="radio" name="q1" value="1"> Partes fisicas do computador </label>
+        <label><input type="radio" name="q1" value="0"> Alimentar a placa-mãe</label>
+        <label><input type="radio" name="q1" value="0"> Sistemas operacionais </label>
+    </div>
+
+    <div class="pergunta">
+        <h2>2. Qual componente é considerado o cérebro do computador?</h2>
+
+        <label><input type="radio" name="q2" value="0">HD</label>
+        <label><input type="radio" name="q2" value="0">fonte</label>
+        <label><input type="radio" name="q2" value="1">Processador</label>
+         <label><input type="radio" name="q2" value="0"> memoria RAM</label>
+    </div>
+
+    <div class="pergunta">
+        <h2>3. A manutenção preventiva serve para:</h2>
+
+        <label><input type="radio" name="q3" value="1"> Evitar problemas futuros</label>
+        <label><input type="radio" name="q3" value="0"> Danificar o hardware</label>
+        <label><input type="radio" name="q3" value="0"> Formatar o computador sempre</label>
+        <label><input type="radio" name="q3" value="0"> Serve para retardar o funcionamento do computador</label>
+        
+    </div>
+
+    <div class="pergunta">
+        <h2>4. Qual componente fornece energia ao computador?</h2>
+
+        <label><input type="radio" name="q4" value="0"> SSD</label>
+        <label><input type="radio" name="q4" value="1"> Fonte de Alimentação</label>
+        <label><input type="radio" name="q4" value="0"> Memória RAM</label>
+        <label><input type="radio" name="q4" value="0"> Refletor solar </label>
+    </div>
+
+    <div class="pergunta">
+        <h2>5. O acúmulo de poeira pode causar:</h2>
+
+        <label><input type="radio" name="q5" value="1"> Superaquecimento</label>
+        <label><input type="radio" name="q5" value="0"> Mais desempenho</label>
+        <label><input type="radio" name="q5" value="0"> Mais memória RAM</label>
+        <label><input type="radio" name="q5" value="0"> O computador fica mais rapido</label>
+    </div>
+
+    <div class="pergunta">
+        <h2>6. Qual desses não e considerado componentes de hardware ?</h2>
+
+        <label><input type="radio" name="q6" value="0"> Teclado</label>
+        <label><input type="radio" name="q6" value="0"> mouse</label>
+        <label><input type="radio" name="q6" value="0"> monitor</label>
+        <label><input type="radio" name="q6" value="1"> Google</label>
+    </div>
+
+<div class="pergunta">
+        <h2>7. Qual papel da placa mãe?</h2>
+
+        <label><input type="radio" name="q7" value="0"> Processar dados </label>
+        <label><input type="radio" name="q7" value="1">Conectar e interligar todos os componentes do computador</label>
+        <label><input type="radio" name="q7" value="0">Fazer um misto </label>
+        <label><input type="radio" name="q7" value="0">Gerenciar somente a pla de vídeo </label>
+    </div>
+
+    <div class="pergunta">
+        <h2>8.Qual a função da memoria RAM?</h2>
+
+        <label><input type="radio" name="q8" value="1">Guarda temporariamente os dados em uso para acesso rápido</label>
+        <label><input type="radio" name="q8" value="0">Pula as memórias principais para o SSD</label>
+        <label><input type="radio" name="q8" value="0">Guardar arquivos de forma permanente </label>
+        <label><input type="radio" name="q8" value="0">Compartlha tela sem uso de cabos </label>
+    </div>
+
+<div class="pergunta">
+        <h2>9.Qual a função do CPU?</h2>
+
+        <label><input type="radio" name="q9" value="1"> Executar os cálculos e instruções dos programas</label>
+        <label><input type="radio" name="q9" value="0">Compartilhar internet</label>
+        <label><input type="radio" name="q9" value="0">Conectar todos os cabos no cooler</label>
+        <label><input type="radio" name="q9" value="0">Guarda temporariamente os dados em uso para acesso rápido </label>
+    </div>
+
+<div class="pergunta">
+        <h2>10.Quais benefícios de um computador bem conservado?</h2>
+
+        <label><input type="radio" name="q10" value="0">Melhor desempenho e diminuição da vida útil </label>
+        <label><input type="radio" name="q10" value="0">Pior desempenho e aumento da vida útil</label>
+        <label><input type="radio" name="q10" value="1">Melhor desempenho e aumento da vida útil</label>
+        <label><input type="radio" name="q10" value="0">Melhor desempenho e diminuição da vida útil</label>
+    </div>
+
+
+
+
+
+    <button onclick="corrigir()">Ver Resultado</button>
+
+    <div id="resultado"></div>
+     
+
+</div>
+
+<script>
+
+function corrigir(){
+
+    let pontos = 0;
+
+    let respostas = document.querySelectorAll('input[type="radio"]:checked');
+
+    respostas.forEach(function(resposta){
+        pontos += Number(resposta.value);
+    });
+
+    document.getElementById("resultado").innerHTML =
+    "Você acertou " + pontos + " de 10 perguntas!";
+}
+
+</script>
+
+</body>
+</html>

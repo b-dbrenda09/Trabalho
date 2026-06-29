@@ -1,0 +1,280 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manutenção de Hardware</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.overlay{
+    background-color:rgba(0,0,0,0.7);
+    min-height:100vh;
+    padding:30px;
+}
+
+header{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+header h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:rgba(255,255,255,0.9);
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:15px;
+}
+
+.card h2{
+    color:#0066cc;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.8;
+}
+
+.hardware{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.hardware img{
+    width:250px;
+    border-radius:10px;
+}
+
+footer{
+    text-align:center;
+    color:white;
+    margin-top:20px;
+}
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(45deg,#00ccff,#0066ff);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+    margin-top:20px;
+}
+
+button:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px #00ccff;
+}
+
+.card{
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+.card{
+    transition: all 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+header h1{
+    font-size:60px;
+    color:#00ccff;
+    text-shadow:0 0 15px #00ccff;
+}
+.hardware img{
+    width:250px;
+    border-radius:15px;
+    border:3px solid #00ccff;
+    box-shadow:0 0 20px rgba(0,204,255,0.5);
+}
+
+.card{
+    animation: aparecer 0.8s ease;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</style>
+
+</head>
+<body>
+
+<div class="overlay">
+
+<header>
+    <h1>Manutenção de Hardware</h1>
+    <p>Cuidados e conservação dos componentes do computador</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>O que é Hardware?</h2>
+
+        <div class="hardware">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUies7yjWz79g-4_ykrGloD3IgxL06SYVW9A&s" alt="Hardware">
+
+            <p>
+                Hardware é o conjunto de todas as partes físicas de um computador ou dispositivo eletrônico, ou seja, tudo aquilo que pode ser visto e tocado. Ele é responsável por receber, processar, armazenar e exibir informações. Componentes como processador, memória RAM, HD, SSD, teclado, mouse e monitor são exemplos de hardware. Sem ele, os programas e sistemas não poderiam funcionar, pois precisam dessas peças para executar suas tarefas.
+            </p>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Importância da Manutenção</h2>
+        <p>
+            A manutenção de hardware é fundamental para garantir o bom funcionamento do computador e evitar problemas que possam comprometer seu desempenho. Por meio da limpeza, verificação e substituição de componentes desgastados, é possível prevenir falhas, superaquecimento e travamentos. Além disso, a manutenção aumenta a vida útil dos equipamentos, reduz custos com reparos, melhora a velocidade e a estabilidade do sistema e garante maior segurança para os dados armazenados. Dessa forma, ela contribui para que o computador funcione de maneira eficiente e confiável por mais tempo.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Manutenção Preventiva</h2>
+        <p>
+            A manutenção preventiva é o conjunto de ações realizadas periodicamente para evitar falhas e problemas em um equipamento antes que eles aconteçam. No caso de computadores, ela inclui limpeza interna, verificação de cabos, atualização de componentes e monitoramento da temperatura do sistema.
+
+Por exemplo, imagine que uma escola possui um laboratório de informática com vários computadores. Um dos computadores acumula muita poeira em seu interior ao longo do tempo. Sem manutenção preventiva, a poeira pode bloquear a circulação de ar, causando superaquecimento e danos aos componentes. Porém, ao realizar limpezas periódicas e verificar o funcionamento dos coolers, o problema é evitado, garantindo que o computador continue funcionando corretamente e sem interrupções.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Principais Componentes</h2>
+        
+            • Processador (CPU)<br><br>
+            <div class="hardware">
+            <img src="https://cdn.pixabay.com/photo/2019/08/08/16/56/cpu-4393383_640.jpg"width="200" height="200">
+            <p>É o componente responsável por executar os cálculos e instruções dos programas. Pode ser comparado ao cérebro do computador, pois coordena praticamente todas as tarefas. Quanto mais potente o processador, mais rápido o 
+            computador consegue realizar atividades como navegar na internet, jogar e editar vídeos.
+            <br>
+                  
+
+                  </p>
+            </div>
+    </div>
+     <div class="card">
+        
+    
+           
+            
+            • Fonte de alimentação<br><br>
+
+            <div class="hardware">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqZUGTypTwP9kwExrOdgtFSFoEUrMG-Imj9uCwUgXqk8q3YsbCGI1zUjQ2&s=10"width="200" height="200"><br>
+            <p>É a peça que fornece energia elétrica para todos os componentes do computador. Ela converte a energia da tomada para níveis adequados ao funcionamento do PC. Uma fonte de boa qualidade ajuda a proteger os componentes contra falhas e oscilações de energia.</p>
+            </div>
+    </div>
+     <div class="card">
+
+            • Placa de vídeo<br><br>
+
+            <div class="hardware">
+            <img src="https://shopee.com.br/blog/wp-content/uploads/2021/12/Como-escolher-uma-placa-de-video-para-o-seu-PC.jpg"width="200" height="200"><br>
+            </p>É responsável pelo processamento gráfico e pela exibição das imagens no monitor. Ela alivia o trabalho do processador em tarefas visuais, como jogos, modelagem 3D e edição de vídeo. Quanto mais potente a placa de vídeo, melhor será o desempenho gráfico.</p>
+            </div>
+    </div>
+     <div class="card">
+
+        Memória RAM<br><br>
+        <div class="hardware">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaTjCrzC4CqdILu5_5OMw0MyO-H7HXLTGWmCHsrydvzhQssoyqtnfylqY&s=10"width="200" height="200"></p>
+     </p>É a memória temporária utilizada para armazenar dados dos programas que estão em uso. Ela permite acesso rápido às informações necessárias para o funcionamento do sistema. Ter mais memória RAM melhora a capacidade de executar vários programas ao mesmo tempo sem travamentos.</p>
+        </div>
+
+    </div>
+         <div class="card">
+
+             Placa-mãe<br><br>
+             <div class="hardware">
+            <img src="https://cdn.awsli.com.br/600x700/550/550177/produto/2507304147ab041aaa2.jpg" width="200" height="200"></p>
+            </p>É a principal placa do computador, responsável por conectar e integrar todos os componentes. Nela são instalados o processador, a memória RAM, as unidades de armazenamento e outros dispositivos. Seu papel é garantir que todos os componentes se comuniquem corretamente.</p>
+           </div>
+           
+           
+           
+            </div>
+
+            <div class="card">
+                
+                 • HD e SSD<br><br>
+                 <div class="hardware">
+                 <img src="https://www.alvocomputadores.com.br/wp-content/uploads/2016/09/HD.jpg"width="250" height="200"></p>
+                 </p>São dispositivos usados para armazenar permanentemente o sistema operacional, programas e arquivos do usuário. O HD utiliza discos magnéticos para guardar dados, enquanto o SSD usa memória eletrônica, sendo muito mais rápido. Atualmente, o SSD é o mais recomendado devido ao seu melhor desempenho.</p>
+                </div>
+                
+                
+                
+                </div>
+
+                
+
+
+    <div class="card">
+        <h2>Benefícios</h2>
+        <p>
+            Computadores bem conservados e com a manutenção em dia oferecem diversos benefícios. Quando recebem limpeza, atualizações e verificações periódicas, tendem a apresentar melhor desempenho, funcionando de forma mais rápida e estável, com menos travamentos e lentidão. Além disso, a manutenção preventiva ajuda a prolongar a vida útil dos componentes, evitando problemas causados pelo acúmulo de poeira, superaquecimento e desgaste excessivo das peças. Outro benefício importante é a redução do risco de falhas e da perda de dados, já que possíveis problemas podem ser identificados e corrigidos antes de se tornarem mais graves. A segurança também é reforçada por meio de atualizações de software e sistemas, que corrigem vulnerabilidades e ajudam a proteger o computador contra vírus e outras ameaças digitais. Além disso, manter o equipamento em boas condições pode gerar economia, pois evita gastos elevados com reparos emergenciais e substituição precoce de componentes. Dessa forma, um computador bem cuidado proporciona mais eficiência, segurança, produtividade e conforto para seus usuários.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Site Educativo - Manutenção de Hardware</p>
+</footer>
+<center>
+ <a href="site.html"><button> ACESSE O QUIZ</button> </a>
+<center>
+</div>
+
+</body>
+</html>
+```
