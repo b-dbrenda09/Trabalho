@@ -92,3 +92,146 @@ button:hover{
 
 </div>
 </style>
+
+
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.overlay{
+    background-color:rgba(0,0,0,0.7);
+    min-height:100vh;
+    padding:30px;
+}
+
+header{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+header h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:rgba(255,255,255,0.9);
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:15px;
+}
+
+.card h2{
+    color:#0066cc;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.8;
+}
+
+.hardware{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.hardware img{
+    width:250px;
+    border-radius:10px;
+}
+
+footer{
+    text-align:center;
+    color:white;
+    margin-top:20px;
+}
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(45deg,#00ccff,#0066ff);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+    margin-top:20px;
+}
+
+button:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px #00ccff;
+}
+
+.card{
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+.card{
+    transition: all 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+header h1{
+    font-size:60px;
+    color:#00ccff;
+    text-shadow:0 0 15px #00ccff;
+}
+.hardware img{
+    width:250px;
+    border-radius:15px;
+    border:3px solid #00ccff;
+    box-shadow:0 0 20px rgba(0,204,255,0.5);
+}
+
+.card{
+    animation: aparecer 0.8s ease;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</style>
+There is a color picker here.
